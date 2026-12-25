@@ -16,3 +16,11 @@ def greet(a,b):
 greet(a='python',b='java')
 greet(b='java',a='python')
 # variable length arguments
+def pizza_toppings(*toppings,crust):
+    print(toppings,crust)
+pizza_toppings('cheese','onion','corn','capsicum',crust='thin')
+# variable length keyword arguments
+def details(**data):
+    print(data)
+details(name='jaya',age=21,skills='python-java-sql')
+
